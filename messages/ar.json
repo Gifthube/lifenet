@@ -1,0 +1,34 @@
+{
+  "Navigation": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "about": "من نحن",
+    "cart": "عربة التسوق"
+  },
+  "TrustBar": {
+    "authentic": "منتجات أصلية 100%",
+    "fastResponse": "رد سريع عبر واتساب",
+    "warranty": "ضمان على جميع المنتجات",
+    "fastDelivery": "توصيل سريع"
+  },
+  "Home": {
+    "heroTitle": "حلول شبكات موثوقة في السودان",
+    "heroSubtitle": "أجهزة مايكروتيك، سيسكو، ومعدات شبكات أصلية مع دعم فني مختص عبر الواتساب.",
+    "shopNow": "تسوق الآن",
+    "featuredCategories": "فئات مميزة",
+    "bestSellers": "الأكثر مبيعاً"
+  },
+  "Product": {
+    "addToCart": "أضف إلى السلة",
+    "askOnWhatsApp": "اطلب عبر الواتساب",
+    "inStock": "متوفر",
+    "outOfStock": "غير متوفر",
+    "lowStock": "كمية محدودة"
+  },
+  "Cart": {
+    "title": "سلة المشتريات",
+    "empty": "سلة المشتريات فارغة.",
+    "total": "المجموع",
+    "orderViaWhatsApp": "اطلب عبر الواتساب"
+  }
+}

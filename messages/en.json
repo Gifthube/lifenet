@@ -1,0 +1,34 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "cart": "Cart"
+  },
+  "TrustBar": {
+    "authentic": "100% Authentic",
+    "fastResponse": "Fast WhatsApp Response",
+    "warranty": "Warranty Included",
+    "fastDelivery": "Fast Delivery"
+  },
+  "Home": {
+    "heroTitle": "Reliable Networking Solutions for Sudan",
+    "heroSubtitle": "Genuine MikroTik, Cisco, and networking gear with expert support right on WhatsApp.",
+    "shopNow": "Shop Now",
+    "featuredCategories": "Featured Categories",
+    "bestSellers": "Best Sellers"
+  },
+  "Product": {
+    "addToCart": "Add to Cart",
+    "askOnWhatsApp": "Ask on WhatsApp",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "lowStock": "Low Stock"
+  },
+  "Cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty.",
+    "total": "Total",
+    "orderViaWhatsApp": "Order via WhatsApp"
+  }
+}
